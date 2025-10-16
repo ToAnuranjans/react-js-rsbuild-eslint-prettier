@@ -1,0 +1,8 @@
+{
+  "appName": "Rsbuild Starter",
+  "allowSignup": true,
+  "featureFlags": {
+    "betaDashboard": false,
+    "enableEmailNotifications": true
+  }
+}

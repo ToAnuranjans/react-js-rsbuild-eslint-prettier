@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Wire up Rsbuild mock API",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Style the settings screen",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Replace placeholder URLs in .env files",
+    "completed": false
+  }
+]

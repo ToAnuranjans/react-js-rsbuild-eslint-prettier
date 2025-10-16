@@ -3,6 +3,7 @@ import About from './screens/About';
 import GettingStarted from './screens/GettingStarted';
 import Home from './screens/Home';
 import NotFound from './screens/NotFound';
+import Settings from './screens/Settings';
 import { currentUrls } from './config/urls';
 
 const navLinkClassName = ({ isActive }) =>
@@ -36,6 +37,9 @@ const App = () => (
           <NavLink to="/getting-started" className={navLinkClassName}>
             Getting Started
           </NavLink>
+          <NavLink to="/settings" className={navLinkClassName}>
+            Settings
+          </NavLink>
         </nav>
       </div>
     </header>
@@ -46,6 +50,7 @@ const App = () => (
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="getting-started" element={<GettingStarted />} />
+          <Route path="settings" element={<Settings />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>
