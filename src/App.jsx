@@ -1,8 +1,9 @@
 import { NavLink, Route, Routes } from 'react-router-dom';
-import About from './pages/About';
-import GettingStarted from './pages/GettingStarted';
-import Home from './pages/Home';
-import NotFound from './pages/NotFound';
+import About from './screens/About';
+import GettingStarted from './screens/GettingStarted';
+import Home from './screens/Home';
+import NotFound from './screens/NotFound';
+import { currentUrls } from './config/urls';
 
 const navLinkClassName = ({ isActive }) =>
   [
@@ -12,6 +13,8 @@ const navLinkClassName = ({ isActive }) =>
       : 'text-slate-200 hover:bg-slate-800/80 hover:text-white',
   ].join(' ');
 
+const appName = import.meta.env.PUBLIC_APP_NAME ?? 'Rsbuild Starter';
+
 const App = () => (
   <div className="flex min-h-screen flex-col bg-slate-950 text-slate-100">
     <header className="border-b border-slate-800 bg-slate-900/60 backdrop-blur">
@@ -20,7 +23,7 @@ const App = () => (
           to="/"
           className="text-lg font-semibold tracking-tight text-sky-400 hover:text-sky-300"
         >
-          Rsbuild Starter
+          {appName}
         </NavLink>
 
         <nav className="flex gap-2">
@@ -49,7 +52,15 @@ const App = () => (
     </main>
 
     <footer className="border-t border-slate-800 bg-slate-900/40 px-6 py-6 text-center text-sm text-slate-400">
-      Built with React, Rsbuild, Tailwind CSS, ESLint, Prettier, and Husky.
+      Built with React, Rsbuild, Tailwind CSS, ESLint, Prettier, and Husky.{' '}
+      <a
+        href={currentUrls.docsUrl}
+        target="_blank"
+        rel="noreferrer"
+        className="text-sky-400 hover:text-sky-300"
+      >
+        Project docs
+      </a>
     </footer>
   </div>
 );

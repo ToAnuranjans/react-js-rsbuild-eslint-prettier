@@ -31,7 +31,7 @@ const Home = () => (
       <div className="rounded-xl border border-slate-800/80 bg-slate-900/50 p-4">
         <dt className="font-semibold text-slate-100">Routing ready</dt>
         <dd className="mt-1 leading-relaxed">
-          React Router 7 wired in with example pages so navigation just works
+          React Router 7 wired in with example screens so navigation just works
           out of the box.
         </dd>
       </div>
